@@ -2,7 +2,15 @@
 
 Unofficial Chrome extension with four dark themes for Freshdesk. Not affiliated with or endorsed by Freshworks.
 
-![Graphite theme on a demo page](docs/screenshot.png)
+## Themes
+
+| Graphite | Black |
+| --- | --- |
+| ![Graphite theme on a demo page](docs/graphite.png) | ![Black theme on a demo page](docs/black.png) |
+
+| Plum | Midnight |
+| --- | --- |
+| ![Plum theme on a demo page](docs/plum.png) | ![Midnight theme on a demo page](docs/midnight.png) |
 
 ## Install
 
