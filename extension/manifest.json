@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "Freshdesk Better Darkmode",
+  "version": "1.0.0",
+  "description": "Readable dark themes for your Freshdesk helpdesk. Unofficial, not affiliated with Freshworks.",
+  "permissions": [
+    "storage",
+    "scripting",
+    "activeTab"
+  ],
+  "action": {
+    "default_title": "Choose a dark theme",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.freshdesk.com/*",
+        "https://*.myfreshworks.com/*"
+      ],
+      "js": [
+        "themes.js",
+        "content.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true,
+      "match_about_blank": true
+    }
+  ],
+  "optional_host_permissions": [
+    "https://*/*"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

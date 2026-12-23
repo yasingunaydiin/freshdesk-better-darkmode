@@ -1,0 +1,20 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+  body { margin: 0; padding: 12px; width: 320px; background: #202124; color: #fff; font: 13px system-ui, sans-serif; }
+  #list { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  button { font: inherit; color: inherit; cursor: pointer; background: none; border: 2px solid #44474d; border-radius: 10px; padding: 6px; }
+  button[aria-pressed="true"] { border-color: #8ab4f8; }
+  .pv { display: flex; height: 112px; border-radius: 6px; overflow: hidden; margin-bottom: 6px; }
+  .rail { width: 16px; }
+  .body { flex: 1; padding: 6px; }
+  .card { border: 1px solid; border-radius: 4px; padding: 4px 6px; margin-bottom: 4px; text-align: left; font-size: 9px; line-height: 13px; }
+  .tag { border-radius: 3px; padding: 0 3px; margin-right: 3px; }
+  #off, #site { width: 100%; margin-top: 10px; }
+  [hidden] { display: none; }
+</style>
+<div id="list"></div>
+<button id="site" hidden></button>
+<button id="off">Turn dark mode off</button>
+<script src="themes.js"></script>
+<script src="popup.js"></script>
